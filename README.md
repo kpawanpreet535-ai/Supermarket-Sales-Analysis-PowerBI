@@ -68,7 +68,7 @@ These slicers allow users to explore the data from different perspectives.
 
 ## 📷 Dashboard Preview
 
-![Supermarket Sales Dashboard](dashboard.png)
+![Supermarket Sales Dashboard](dashboard.jpeg))
 
 ## 🎯 Project Objectives & Learning Outcomes
 
